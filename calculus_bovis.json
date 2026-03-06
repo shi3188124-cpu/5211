@@ -1,0 +1,147 @@
+{
+  "id": 5917,
+  "name_zh": "牛黄",
+  "name_en": "Calculus Bovis",
+  "name_latin": "Bovis Calculus",
+  "aliases": [
+    "丑宝",
+    "西黄"
+  ],
+  "source": "牛科动物牛 (Bos taurus domesticus Gmelin) 的胆囊、胆管或肝管中的结石",
+  "category": "清热药 — 清热解毒药",
+  "properties": {
+    "taste": "苦、甘",
+    "nature": "凉",
+    "meridians": ["心", "肝"]
+  },
+  "functions": [
+    "清心",
+    "豁痰",
+    "开窍",
+    "凉肝",
+    "息风",
+    "解毒"
+  ],
+  "indications": [
+    "热病神昏",
+    "中风痰迷",
+    "惊痫抽搐",
+    "癫痫发狂",
+    "咽喉肿痛",
+    "口舌生疮",
+    "痈肿疔疮"
+  ],
+  "dosage": "0.15 ~ 0.35g，多入丸散用，不宜入煎剂",
+  "cautions": [
+    "孕妇慎用",
+    "非实热证不宜使用"
+  ],
+  "classical_formulas": [
+    {
+      "name": "安宫牛黄丸",
+      "source": "《温病条辨》",
+      "usage": "清热解毒，豁痰开窍，用于热病、邪入心包、高热惊厥、神昏谵语"
+    },
+    {
+      "name": "牛黄清心丸",
+      "source": "《痘疹世医心法》",
+      "usage": "清心化痰，镇惊祛风"
+    },
+    {
+      "name": "牛黄解毒片",
+      "source": "现代方剂",
+      "usage": "清热解毒，用于火热内盛、咽喉肿痛、牙龈肿痛、口舌生疮"
+    },
+    {
+      "name": "牛黄上清丸",
+      "source": "现代方剂",
+      "usage": "清热泻火，散风止痛"
+    }
+  ],
+  "chemical_components": [
+    {
+      "name": "胆红素",
+      "name_en": "Bilirubin",
+      "description": "主要有效成分之一，具有解热、镇静作用"
+    },
+    {
+      "name": "胆酸",
+      "name_en": "Cholic acid",
+      "description": "促进脂肪消化吸收"
+    },
+    {
+      "name": "去氧胆酸",
+      "name_en": "Deoxycholic acid",
+      "description": "具有利胆、抗炎作用"
+    },
+    {
+      "name": "牛磺酸",
+      "name_en": "Taurine",
+      "description": "具有解热、镇静、抗惊厥及增强免疫功能的作用"
+    },
+    {
+      "name": "胆固醇",
+      "name_en": "Cholesterol",
+      "description": "结石的基质成分"
+    },
+    {
+      "name": "卵磷脂",
+      "name_en": "Lecithin",
+      "description": "脂质成分"
+    },
+    {
+      "name": "多种微量元素",
+      "name_en": "Trace elements (Cu, Fe, Mg, Zn, etc.)",
+      "description": "含铜、铁、镁、锌等多种微量元素"
+    }
+  ],
+  "pharmacological_actions": [
+    {
+      "action": "镇静抗惊厥",
+      "description": "牛黄中的牛磺酸等成分对中枢神经系统有抑制作用，能镇静、抗惊厥"
+    },
+    {
+      "action": "解热",
+      "description": "对实验性发热动物有明显的解热作用"
+    },
+    {
+      "action": "抗炎",
+      "description": "对多种炎症模型均有明显的抗炎作用"
+    },
+    {
+      "action": "强心、降压",
+      "description": "小剂量对心脏有兴奋作用，能降低血压"
+    },
+    {
+      "action": "利胆、保肝",
+      "description": "能促进胆汁分泌，具有保肝利胆作用"
+    },
+    {
+      "action": "抗菌",
+      "description": "对多种致病菌有抑制作用"
+    }
+  ],
+  "types": [
+    {
+      "type": "天然牛黄",
+      "description": "从牛的胆囊中自然形成的结石，产量极低，价格昂贵",
+      "quality": "上品"
+    },
+    {
+      "type": "人工牛黄",
+      "description": "按照天然牛黄的主要成分人工配制而成",
+      "quality": "常用替代品"
+    },
+    {
+      "type": "体外培育牛黄",
+      "description": "利用生物技术在体外模拟牛体内胆结石的形成过程培育而成",
+      "quality": "较接近天然牛黄"
+    }
+  ],
+  "identification": {
+    "appearance": "卵形、类球形、三角形或四方形，大小不一。表面黄红色至棕黄色，有的表面挂有一层黑色光亮的薄膜",
+    "texture": "质轻，气清香，味苦而后甘，有清凉感，嚼之易碎，不粘牙",
+    "cross_section": "断面金黄色，可见细密的同心层纹",
+    "powder_test": "其粉末以少许加清水调和，涂于指甲上，能将指甲染成黄色，习称"挂甲""
+  }
+}
